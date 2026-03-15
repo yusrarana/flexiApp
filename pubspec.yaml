@@ -1,0 +1,61 @@
+name: googleads
+description: A Flutter app demonstrating multiple mobile features.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Ads
+  google_mobile_ads: ^4.0.0
+  image_picker: ^1.0.7
+
+  # Google Maps
+  google_maps_flutter: ^2.5.0
+
+  # Camera
+  camera: ^0.10.5+5
+
+  # Video Player
+  video_player: ^2.8.2
+
+  # Audio Recorder
+  record: ^6.1.0
+  audioplayers: ^5.2.1
+  path_provider: ^2.1.2
+
+  # Fingerprint
+  local_auth: ^2.1.6
+
+  # QR Scanner
+  mobile_scanner: ^3.5.5
+
+  # WebView
+  webview_flutter: ^4.4.2
+
+  # Firebase Push
+  firebase_core: ^2.30.0
+  firebase_messaging: ^14.7.0
+
+  # Stripe
+  flutter_stripe: ^10.1.0
+
+  # Localization
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
